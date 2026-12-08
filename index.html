@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DEXTRUS - creative developer portfolio."
+    />
+    <title>DEXTRUS - Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#121212",
+              accent: "#c44a00",
+              muted: "#9ba1b7",
+            },
+            fontFamily: {
+              sans: ["Arial", "Helvetica", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css"
+    />
+    <script>
+      const navigationEntry = performance.getEntriesByType("navigation")[0];
+      if (
+        navigationEntry &&
+        navigationEntry.type === "reload" &&
+        window.matchMedia("(prefers-reduced-motion: no-preference)").matches
+      ) {
+        document.documentElement.classList.add("page-refresh");
+        document.documentElement.classList.add("copy-refresh");
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="DEXTRUS home">DEXTRUS<span>.</span></a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#work">Work</a>
+          <a class="nav-link" href="#contact">Contact</a>
+          <a class="hire-button" href="#contact">Hire me</a>
+        </nav>
+
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobile-navigation"
+        >
+          <i class="hgi hgi-stroke hgi-menu-01" aria-hidden="true"></i>
+        </button>
+
+        <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+          <div class="mobile-nav-links">
+            <a class="nav-link" href="#home">
+              <span>Home</span>
+              <small>01</small>
+            </a>
+            <a class="nav-link" href="#about">
+              <span>About</span>
+              <small>02</small>
+            </a>
+            <a class="nav-link" href="#work">
+              <span>Work</span>
+              <small>03</small>
+            </a>
+            <a class="nav-link" href="#contact">
+              <span>Contact</span>
+              <small>04</small>
+            </a>
+          </div>
+          <a class="hire-button" href="#contact">Hire me <i class="hgi hgi-stroke hgi-arrow-up-right-01" aria-hidden="true"></i></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Home">
+        <h1 class="hero-title"><span class="hero-letter">D</span><span class="hero-letter">E</span><span class="hero-letter">X</span><span class="hero-letter">T</span><span class="hero-letter">R</span><span class="hero-letter">U</span><span class="hero-letter">S</span></h1>
+        <div class="hero-content">
+          <div class="hero-intro">
+            <ul class="service-tags" aria-label="Services">
+              <li>Product design</li>
+              <li>UI/UX design</li>
+              <li>Website development</li>
+              <li>Product consultation</li>
+            </ul>
+            <p class="hero-description">
+              I'm a creative product designer and website developer who turns
+              complex ideas into thoughtful digital experiences.
+            </p>
+            <div class="hero-actions">
+              <a class="hero-action hero-action-primary" href="#contact">
+                Hire me
+                <i class="hgi hgi-stroke hgi-arrow-up-right-01" aria-hidden="true"></i>
+              </a>
+              <a class="hero-action hero-action-secondary" href="#work">
+                See my work
+                <i class="hgi hgi-stroke hgi-arrow-right-01" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <img
+            class="hero-portrait"
+            src="assets/portrait.png"
+            alt="Portrait against an orange background"
+          />
+        </div>
+      </section>
+      <section class="experience" id="about" aria-labelledby="experience-label">
+        <div class="experience-inner">
+          <p class="experience-label" id="experience-label">Experience</p>
+          <p class="experience-copy">
+            For more than four years, I've shaped digital products with
+            founders and clients across eight countries — from the first rough
+            idea to interfaces people actually enjoy using.
+          </p>
+        </div>
+        <ul class="experience-stats" aria-label="Career highlights">
+          <li class="experience-stat">
+            <p class="stat-value" data-count="4">4<span>+</span></p>
+            <p class="stat-label">Years of experience</p>
+          </li>
+          <li class="experience-stat">
+            <p class="stat-value" data-count="8">8<span>+</span></p>
+            <p class="stat-label">Countries worked with</p>
+          </li>
+          <li class="experience-stat">
+            <p class="stat-value" data-count="16">16</p>
+            <p class="stat-label">Case studies published</p>
+          </li>
+          <li class="experience-stat">
+            <p class="stat-value" data-count="20">20<span>+</span></p>
+            <p class="stat-label">Projects completed</p>
+          </li>
+        </ul>
+      </section>
+      <section class="selected-work" id="work" aria-labelledby="selected-work-title">
+        <div class="selected-work-inner">
+          <p class="selected-work-eyebrow">Selected Work</p>
+          <h2 class="selected-work-title" id="selected-work-title">
+            Work that moves ideas into products.
+          </h2>
+          <div class="selected-work-controls">
+            <div class="work-category" aria-label="UI/UX Design, 17 projects">
+              <span class="work-category-dot" aria-hidden="true"></span>
+              <span class="work-category-name">UI/UX Design</span>
+              <span class="work-category-count">17</span>
+              <span class="work-category-chevron" aria-hidden="true"></span>
+            </div>
+            <p class="work-view-all">
+              View all
+              <span aria-hidden="true">→</span>
+            </p>
+          </div>
+          <ul class="work-tools" aria-label="Tools used in selected work">
+            <li class="work-tool">
+              <span class="work-tool-icon work-tool-icon-design" aria-hidden="true">▦</span>
+              <span>Figma</span>
+            </li>
+            <li class="work-tool">
+              <span class="work-tool-icon work-tool-icon-ai" aria-hidden="true">◌</span>
+              <span>ChatGPT</span>
+            </li>
+            <li class="work-tool">
+              <span class="work-tool-icon work-tool-icon-research" aria-hidden="true">⌁</span>
+              <span>Maze</span>
+            </li>
+            <li class="work-tool">
+              <span class="work-tool-icon work-tool-icon-ai" aria-hidden="true">✣</span>
+              <span>Claude</span>
+            </li>
+            <li class="work-tool">
+              <span class="work-tool-icon work-tool-icon-search" aria-hidden="true">⌕</span>
+              <span>Perplexity AI</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="contact" aria-label="Contact"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
