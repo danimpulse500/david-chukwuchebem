@@ -187,6 +187,28 @@ if (featuredProjects) {
       });
     };
 
+    featuredProjects.addEventListener(
+      "wheel",
+      (event) => {
+        if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) {
+          return;
+        }
+
+        const maxScroll =
+          featuredProjects.scrollWidth - featuredProjects.clientWidth;
+        const canScroll =
+          event.deltaY > 0
+            ? featuredProjects.scrollLeft < maxScroll - 1
+            : featuredProjects.scrollLeft > 1;
+
+        if (canScroll) {
+          event.preventDefault();
+          featuredProjects.scrollLeft += event.deltaY;
+        }
+      },
+      { passive: false },
+    );
+
     scrollButtons.forEach((button) => {
       button.addEventListener("click", () => {
         const firstCard = featuredProjects.querySelector(".project-card");
