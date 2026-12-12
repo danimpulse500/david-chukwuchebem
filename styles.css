@@ -607,6 +607,10 @@ body {
   stroke-width: 1.75;
 }
 
+.work-tool-icon-chatgpt {
+  color: #111111;
+}
+
 .work-tool-icon-maze .work-tool-mark,
 .work-tool-icon-claude .work-tool-mark,
 .work-tool-icon-search .work-tool-mark {

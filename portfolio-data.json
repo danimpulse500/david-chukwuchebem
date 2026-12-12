@@ -7,7 +7,13 @@
       "tools": [
         "figma",
         "chatgpt",
-        "claude"
+        "claude",
+        "lego-mindstorm",
+        "spike-prime",
+        "arduino",
+        "vscode",
+        "git",
+        "github"
       ]
     },
     {
@@ -29,7 +35,8 @@
   "tools": [
     {
       "id": "figma",
-      "name": "Figma"
+      "name": "Figma",
+      "icon": "assets/tool-badge/figma-logo.svg"
     },
     {
       "id": "chatgpt",
