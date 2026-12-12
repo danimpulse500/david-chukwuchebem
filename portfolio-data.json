@@ -7,15 +7,13 @@
       "tools": [
         "figma",
         "chatgpt",
-        "maze",
-        "claude",
-        "perplexity-ai"
+        "claude"
       ]
     },
     {
       "id": "other",
       "label": "Robotics education",
-      "tools": []
+      "tools": ["lego-mindstorm", "spike-prime", "arduino"]
     },
     {
       "id": "web-development",
@@ -26,11 +24,6 @@
         "github",
         "claude"
       ]
-    },
-    {
-      "id": "consulting",
-      "label": "Product consultation",
-      "tools": []
     }
   ],
   "tools": [
@@ -41,10 +34,6 @@
     {
       "id": "chatgpt",
       "name": "ChatGPT"
-    },
-    {
-      "id": "maze",
-      "name": "Maze"
     },
     {
       "id": "claude",
@@ -67,250 +56,59 @@
       "icon": "assets/tool-badge/vscode_icon.webp"
     },
     {
-      "id": "perplexity-ai",
-      "name": "Perplexity AI"
+      "id": "lego-mindstorm",
+      "name": "LEGO Mindstorms",
+      "icon": "assets/tool-badge/legomindstorm-logo.png"
+    },
+    {
+      "id": "spike-prime",
+      "name": "SPIKE Prime",
+      "icon": "assets/tool-badge/spikeprim-logo.png"
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino",
+      "icon": "assets/tool-badge/arduimo-icon.webp"
     }
   ],
   "projects": [
     {
-      "slug": "no-plot",
-      "title": "NO PLOT Website",
+      "slug": "prefran-global-ventures",
+      "title": "Prefran Global Ventures",
       "category": "Website",
       "filter": "web-development",
-      "summary": "A bold digital home for a creative studio, designed to make its work impossible to miss.",
-      "cover": "50d80b5818c442be408f435fc6a5d020768b5adc-808x632.avif",
-      "alt": "NO PLOT website homepage"
+      "summary": "A corporate website introducing Prefran Global Ventures and its Cassovita cassava flour products.",
+      "cover": "assets/project-snapshots/web/web1.png",
+      "alt": "Prefran Cassovita homepage featuring cassava products",
+      "gallery": [
+        {
+          "src": "assets/project-snapshots/web/web2.png",
+          "alt": "Prefran Global Ventures company overview"
+        },
+        {
+          "src": "assets/project-snapshots/web/web3.png",
+          "alt": "Prefran Global Ventures mission and vision"
+        }
+      ]
     },
     {
-      "slug": "phenas-portfolio",
-      "title": "PHENA's Portfolio",
-      "category": "Website",
-      "filter": "web-development",
-      "summary": "A personal portfolio bringing expressive typography, project stories, and services together.",
-      "cover": "a770bd4252c4a075739ddd9526e328c40ce9c6e7-6003x3114.avif",
-      "alt": "PHENA portfolio homepage"
-    },
-    {
-      "slug": "motosh-mobile-app-redesign",
-      "title": "Mobile App Redesign",
-      "category": "Mobile app",
-      "filter": "mobile",
-      "summary": "A mobile experience redesigned around clearer navigation and more useful everyday journeys.",
-      "cover": "a75524b4ab34f3b9bb2db3d4b5ee5ced179e4fa1-808x632.avif",
-      "alt": "Motosh mobile app redesign cover",
-      "featured": true
-    },
-    {
-      "slug": "roddy-technologies",
-      "title": "Roddy Technologies",
-      "category": "Web app",
-      "filter": "web-development",
-      "summary": "Product flows and interface design for a technology platform built to help websites ship.",
-      "cover": "da4e2de604376cb7123098f7941c2b0fd2f849a4-2000x1037.avif",
-      "alt": "Roddy Technologies website hero",
-      "featured": true
-    },
-    {
-      "slug": "botanical",
-      "title": "Botanical",
-      "category": "Web app",
-      "filter": "web-development",
-      "summary": "An atmospheric storefront concept with editorial layouts and immersive product storytelling.",
-      "cover": "8ef9cb9b13491453c5705e9e7e36aa9ca5429265-6003x3114.avif",
-      "alt": "Botanical website concept"
-    },
-    {
-      "slug": "multi-functional-learning-app",
-      "title": "Multi-Functional Learning App",
-      "category": "Mobile app",
-      "filter": "mobile",
-      "summary": "A learning companion for practice questions, flashcards, group quizzes, and AI study sessions.",
-      "cover": "6591ec39d0943db61b3adae793591ee02a658bb2-808x632.avif",
-      "alt": "Multi-Functional Learning App cover",
-      "featured": true
-    },
-    {
-      "slug": "veloce",
-      "title": "Veloce",
-      "category": "Web app",
-      "filter": "web-development",
-      "summary": "A premium automotive website concept with a digital showroom and immersive vehicle discovery.",
-      "cover": "0755c7b565087eb2db620120b66a698a28820a5e-6003x3114.avif",
-      "alt": "Veloce luxury automotive website"
-    },
-    {
-      "slug": "ai-powered-netflix",
-      "title": "AI-Powered Netflix",
-      "category": "Mobile app",
-      "filter": "mobile",
-      "summary": "A streaming concept that uses AI to help viewers find something to watch with less effort.",
-      "cover": "fa65831ce80fe2ae06b035eb1241faea369a1925-808x632.avif",
-      "alt": "AI-Powered Netflix cover",
-      "featured": true
-    },
-    {
-      "slug": "grymode",
-      "title": "GRYMODE",
-      "category": "Product consultation",
-      "filter": "consulting",
-      "summary": "Product experience recommendations for a fashion platform focused on personal wardrobes.",
-      "cover": "0aac4f1420f4afa5372a464cff2c5d079d1b6373-1448x1086.avif",
-      "alt": "GRYMODE product experience review"
-    },
-    {
-      "slug": "odin-ai",
-      "title": "Odin AI",
-      "category": "Web app",
-      "filter": "web-development",
-      "summary": "A unified AI workspace concept for controlling and connecting everyday desktop applications.",
-      "cover": "c0ed175c8822c78315b7670f3180a4968d8eb463-808x632.avif",
-      "alt": "Odin AI cover",
-      "featured": true
-    },
-    {
-      "slug": "paragon",
-      "title": "Paragon",
-      "category": "Product consultation",
-      "filter": "consulting",
-      "summary": "A UX review focused on user flows, information hierarchy, product language, and content placement.",
-      "cover": "ad785417d389401f2a527b8580c98009f4acbae7-1672x1254.avif",
-      "alt": "Paragon product experience consultation"
-    },
-    {
-      "slug": "autonote-ai-plugin",
-      "title": "AutoNote AI Plugin",
-      "category": "Figma plugin",
+      "slug": "robotics-and-software-tutoring",
+      "title": "Robotics & Software Tutoring",
+      "category": "Robotics education",
       "filter": "other",
-      "summary": "A design handoff plugin concept that turns interface decisions into clearer developer notes.",
-      "cover": "0cdc17578e433c0a4573495671887960ee379551-808x632.avif",
-      "alt": "AutoNote AI plugin cover",
-      "featured": true
-    },
-    {
-      "slug": "packy-ai",
-      "title": "Packy AI",
-      "category": "Product consultation",
-      "filter": "consulting",
-      "summary": "Travel-planning UX recommendations for itinerary creation, progress feedback, and discovery.",
-      "cover": "f4e74654bedc41ea307ae12bd1ab7948dea5b32f-1448x1086.avif",
-      "alt": "Packy AI travel product consultation"
-    },
-    {
-      "slug": "ai-fintech-app",
-      "title": "AI Fintech App",
-      "category": "Mobile app",
-      "filter": "mobile",
-      "summary": "A personal finance experience exploring how AI can make day-to-day money decisions clearer.",
-      "cover": "611b9553ecbd4fae614f90aa1553ea71428b9ac9-808x632.avif",
-      "alt": "AI Fintech App cover"
-    },
-    {
-      "slug": "dimroid",
-      "title": "Dimroid",
-      "category": "Product consultation",
-      "filter": "consulting",
-      "summary": "A website experience review covering content structure, trust signals, and pricing clarity.",
-      "cover": "2f75726022ac02f96dbd09790405efbd3f4e2e97-1448x1086.avif",
-      "alt": "Dimroid website experience consultation"
-    },
-    {
-      "slug": "lumina-voice-controlled-smart-home",
-      "title": "Lumina Smart Home",
-      "category": "Mobile app",
-      "filter": "mobile",
-      "summary": "A voice-first home control concept for managing lights, fans, and connected devices.",
-      "cover": "a5159346e27cd9f7e91e1965f39d8559479a30e9-808x632.avif",
-      "alt": "Lumina Smart Home app cover"
-    },
-    {
-      "slug": "booking-com-design-critique",
-      "title": "Booking.com Critique",
-      "category": "Website",
-      "filter": "web-development",
-      "summary": "A usability critique exploring how search, account prompts, and booking decisions work together.",
-      "cover": "d47bd9baa82ea9be7dbeeddb40044d5e41077eff-800x649.avif",
-      "alt": "Booking.com desktop homepage critique"
-    },
-    {
-      "slug": "whatsapp-status-edit",
-      "title": "WhatsApp Status Edit",
-      "category": "Mobile app",
-      "filter": "mobile",
-      "summary": "A focused interaction improvement that makes editing a posted status easier to discover.",
-      "cover": "446ce677d0607955fab67791d1595b1dc6b782b8-808x632.avif",
-      "alt": "WhatsApp Status Edit cover"
-    },
-    {
-      "slug": "educational-website-ui",
-      "title": "Educational Website UI",
-      "category": "Website",
-      "filter": "web-development",
-      "summary": "A learning-focused website interface designed to make key resources easier to navigate.",
-      "cover": "9805725fa59bb1f11d1987d7cf3cd3b544e37fe8-808x632.avif",
-      "alt": "Educational Website UI cover"
-    },
-    {
-      "slug": "pet-care-giver-web",
-      "title": "Pet Care Giver Web",
-      "category": "Website",
-      "filter": "web-development",
-      "summary": "A friendly service website concept connecting pet owners with trusted care providers.",
-      "cover": "5fc2b8ec277f689d8c2367883df1edb9a1ba47ef-808x632.avif",
-      "alt": "Pet Care Giver Web cover"
-    },
-    {
-      "slug": "luxury-clothing-ecommerce-website",
-      "title": "Luxury Fashion Store",
-      "category": "Website",
-      "filter": "web-development",
-      "summary": "A refined commerce experience designed to let premium garments and photography lead.",
-      "cover": "1dd74341d2d92942b4e59500b6f6c43fb793ca54-808x632.avif",
-      "alt": "Luxury Fashion Store cover"
-    },
-    {
-      "slug": "job-portal-website",
-      "title": "Job Portal Website",
-      "category": "Website",
-      "filter": "web-development",
-      "summary": "A job-search experience that brings role discovery and application details into clearer focus.",
-      "cover": "b191aeb64e7bd92a9025ab411ce845165524dbe5-808x632.avif",
-      "alt": "Job Portal Website cover"
-    },
-    {
-      "slug": "mobile-ecommerce-application",
-      "title": "Mobile Shopping App",
-      "category": "Mobile app",
-      "filter": "mobile",
-      "summary": "A mobile commerce concept shaping a smoother path from browsing to confident checkout.",
-      "cover": "bf46140b1351e48f711666792c7a911a60793f4d-808x632.avif",
-      "alt": "Mobile Shopping App cover"
-    },
-    {
-      "slug": "aura-well-ai",
-      "title": "Aura Well AI",
-      "category": "Web app · Dashboard",
-      "filter": "web-development",
-      "summary": "A health assistant landing page and dashboard concept for making daily wellbeing more manageable.",
-      "cover": "bce7df80fbe22325b3b947ad6c5af733e34056cf-808x632.avif",
-      "alt": "Aura Well AI cover"
-    },
-    {
-      "slug": "ride-buddy",
-      "title": "Ride Buddy",
-      "category": "In-car app",
-      "filter": "other",
-      "summary": "An in-car companion concept designed to make trip information more useful at a glance.",
-      "cover": "d59281d6e92656316bd9ff0f283bf0730ed937bd-808x632.avif",
-      "alt": "Ride Buddy in-car app cover"
-    },
-    {
-      "slug": "swift-sender-ai",
-      "title": "Swift Sender AI",
-      "category": "Web app",
-      "filter": "web-development",
-      "summary": "A SaaS interface concept for making AI-assisted messaging workflows easier to manage.",
-      "cover": "1844f88d17783faa1078516e03ee843cce01be26-808x632.avif",
-      "alt": "Swift Sender AI cover"
+      "summary": "Hands-on robotics and software tutoring sessions introducing students to coding and robot challenges.",
+      "cover": "assets/project-snapshots/robotics-and-software-tutoring/rob_cover.png",
+      "alt": "Robotics tutoring partnership at an ArcLights Foundation event",
+      "gallery": [
+        {
+          "src": "assets/project-snapshots/robotics-and-software-tutoring/proj-2.jpeg",
+          "alt": "Instructor guiding students during a robotics activity"
+        },
+        {
+          "src": "assets/project-snapshots/robotics-and-software-tutoring/proj-3.jpeg",
+          "alt": "Students gathered around a robotics demonstration"
+        }
+      ]
     }
   ]
 }

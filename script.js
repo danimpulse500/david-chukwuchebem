@@ -121,6 +121,9 @@ if (
 }
 
 function getProjectFocus(project) {
+  if (project.slug === "robotics-and-software-tutoring") {
+    return "Robotics and software education";
+  }
   if (project.filter === "mobile") {
     return "Mobile product experience";
   }
@@ -133,6 +136,23 @@ function getProjectFocus(project) {
   return "Digital product design";
 }
 
+function getProjectAssetUrl(path) {
+  return path.startsWith("assets/") ? path : `assets/phena-site/${path}`;
+}
+
+function createProjectGalleryFigure(project, imageData, index) {
+  const figure = document.createElement("figure");
+  const image = document.createElement("img");
+  image.src = getProjectAssetUrl(imageData.src);
+  image.alt = imageData.alt || `${project.title} project screen ${index}`;
+  image.loading = "lazy";
+  image.decoding = "async";
+  const caption = document.createElement("figcaption");
+  caption.textContent = `${project.title} · ${String(index).padStart(2, "0")}`;
+  figure.append(image, caption);
+  return figure;
+}
+
 function renderProjectGallery(project, gallery) {
   gallery.dataset.projectSlug = project.slug;
   gallery.setAttribute("aria-busy", "true");
@@ -140,6 +160,15 @@ function renderProjectGallery(project, gallery) {
   loadingMessage.className = "project-gallery-message";
   loadingMessage.textContent = "Loading project screens…";
   gallery.replaceChildren(loadingMessage);
+
+  if (project.gallery?.length) {
+    const figures = project.gallery.map((image, index) =>
+      createProjectGalleryFigure(project, image, index + 2),
+    );
+    gallery.replaceChildren(...figures);
+    gallery.setAttribute("aria-busy", "false");
+    return;
+  }
 
   fetch("assets/phena-site/manifest.csv")
     .then((response) => {
@@ -180,21 +209,9 @@ function renderProjectGallery(project, gallery) {
         return;
       }
 
-      const figures = images.map((filename, index) => {
-        const figure = document.createElement("figure");
-        const image = document.createElement("img");
-        image.src = `assets/phena-site/${filename}`;
-        image.alt = `${project.title} project screen ${index + 1}`;
-        image.loading = "lazy";
-        image.decoding = "async";
-        const caption = document.createElement("figcaption");
-        caption.textContent = `${project.title} · ${String(index + 1).padStart(
-          2,
-          "0",
-        )}`;
-        figure.append(image, caption);
-        return figure;
-      });
+      const figures = images.map((filename, index) =>
+        createProjectGalleryFigure(project, { src: filename }, index + 1),
+      );
       gallery.replaceChildren(...figures);
       gallery.setAttribute("aria-busy", "false");
     })
@@ -313,7 +330,7 @@ function createProjectModal(projects) {
     category.textContent = project.category;
     title.textContent = project.title;
     summary.textContent = project.summary;
-    cover.src = `assets/phena-site/${project.cover}`;
+    cover.src = getProjectAssetUrl(project.cover);
     cover.alt = project.alt;
     overviewCopy.textContent = project.summary;
     disciplineValue.textContent = project.category;
@@ -374,7 +391,7 @@ function createProjectCard(project, openProject) {
   imageFrame.className = "project-card-image";
 
   const image = document.createElement("img");
-  image.src = `assets/phena-site/${project.cover}`;
+  image.src = getProjectAssetUrl(project.cover);
   image.alt = project.alt;
   image.loading = "lazy";
   image.decoding = "async";
@@ -683,7 +700,7 @@ function initializePortfolio(data) {
         getProjectFocus(project);
 
       const cover = document.querySelector("#project-cover");
-      cover.src = `assets/phena-site/${project.cover}`;
+      cover.src = getProjectAssetUrl(project.cover);
       cover.alt = project.alt;
 
       const currentIndex = projects.indexOf(project);
